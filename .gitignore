@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+
+gpt_env/
+
+.env
+
+logs/
+*.log
+
+.vscode/
+.idea/
